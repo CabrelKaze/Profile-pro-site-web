@@ -1,0 +1,162 @@
+ body{
+  font-family: 'Open Sans', sans-serif;
+ }
+  *{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    }
+    
+.cadre{
+    width: 70%;
+    margin: 4em auto;
+    border: 1.7px solid #000000;
+    border-radius: 5px;
+    
+}
+.bloc1{
+    display: flex;
+    justify-content: space-between;
+    padding: 4em;
+    align-items: center;
+}
+nav a{
+    text-decoration: none;
+    color: inherit;
+    margin: 0em 4.6em;
+    font-size: 10px;
+    
+}
+.bloc2{
+   display: flex;
+   padding: 0em 5em;
+}
+.photoprofil{
+    width: 40%;
+    border: 1px solid black;
+    overflow: hidden;
+    border-radius:50%;
+    height: 280px;
+    }
+img{
+    width: 100%;
+}
+.texte1{
+    width: 60%;
+    padding-left: 4em;
+}
+.texte1 h1 {
+    font-size: 5em;
+}
+.texte1 span{
+    font-size: 25px;
+}
+.texte1 div{
+    display: flex;
+    justify-content: space-between;
+    padding-top:3vh;
+}
+.texte1 div a{
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+    padding: 3em 0em;
+    width: 27%;
+    height: 90px;
+    border: 1px solid black;
+    border-radius: 50%;
+     background: linear-gradient(0deg,#0000ee,#900080);
+}
+.texte1 div a:hover{
+    color: red;
+}
+.texte1 p {
+    padding-top:3vh;
+    font-size: 12px;
+    
+}
+.bloc3{
+    display: flex;
+    justify-content:space-between;
+    padding:2em;
+   background: linear-gradient(0deg,#0000ee,#900080);    
+}
+.bloc3 div {
+    width: 25%;
+   
+}
+.pho2{
+    display: flex;/*
+    justify-content: center;
+  */
+    
+}
+.photo2{
+    height:46px;
+    width: 35%;
+    border-radius: 50%;
+    border: 1px solid black;
+    overflow: hidden;
+}
+.pho2 p{
+    font-size: 10px;
+    padding-left: 5px;
+    color:#ffffff;
+    
+}
+.pho3{
+    display: flex;
+}
+.photo3{
+    height:49px;
+    border-radius: 50%;
+    border: 1px solid black;
+    overflow: hidden;
+    padding: 0em 0.011111em;
+}
+.pho3 p{
+     font-size: 10px;
+    padding-left: 7px;
+    color:#ffffff;
+}
+.pho3 div a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.pho4{
+    display: flex;
+}
+.photo4{
+    height:50.9px;
+    width: 35%;
+    border-radius: 50%;
+    border: 1px solid black;
+    overflow: hidden;
+}
+.pho4 p{
+     font-size: 9px;
+    padding-left: 5px;
+    color:#ffffff;
+}
+
+.pho5 {
+    display: flex;
+}
+.photo5{
+    height:49px;
+   
+    border-radius: 50%;
+    border: 1px solid black;
+    overflow: hidden;
+}
+.pho5 p{
+    font-size: 5.8px;
+    padding-left: 5px;
+    color:#ffffff;
+}
+.pho5 div a{
+    text-decoration: none;
+    color: inherit;
+}
